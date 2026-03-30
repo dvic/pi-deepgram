@@ -1,0 +1,31 @@
+{
+  "name": "pi-deepgram",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Realtime Deepgram dictation extension for pi",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --import tsx --test",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^5.0.0"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
